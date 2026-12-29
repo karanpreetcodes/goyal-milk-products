@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #faf6ee;
+  --color-cream-deep: #f2eadb;
+  --color-milk: #fffdf9;
+  --color-forest: #1b4332;
+  --color-forest-deep: #122e22;
+  --color-forest-soft: #2d5f47;
+  --color-ghee: #c58b2a;
+  --color-ghee-light: #e7c67e;
+  --color-ghee-soft: #f9efd6;
+  --color-ink: #231e18;
+  --color-ink-muted: #665d50;
+  --color-border-warm: #e4d9c5;
+  --color-whatsapp: #1fa855;
+  --color-whatsapp-dark: #188c46;
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-punjabi: var(--font-gurmukhi), var(--font-jakarta), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.75rem;
+  background-color: #ffffff;
+  color: #231e18;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #231e18;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-gurmukhi {
+  font-family: var(--font-punjabi);
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 5s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.35s ease-out forwards;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
